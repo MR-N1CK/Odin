@@ -1,0 +1,20 @@
+# Exclude all Rust source code and build files
+*.rs
+Cargo.lock
+Cargo.toml
+target/
+installer/
+systemd/
+*.sh
+sentrix
+sentrix-agent
+sentrix-common
+
+# Keep only documentation and PoC deliverables
+!README.md
+!LICENSE
+!.gitignore
+!docs/
+!docs/*
+!poc/
+!poc/*

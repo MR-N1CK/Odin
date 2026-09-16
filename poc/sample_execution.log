@@ -1,0 +1,39 @@
+🛡️  SENTRIX: Autonomous Linux Kernel EDR Sentinel v2.4.0
+   Engine: Rust 2021 Edition (x86_64) | In-Kernel Threat Containment
+   Author: Prince Gaur (@Mr-N1ck)
+
+🔍 Initiating Sentrix synchronous system threat sweep...
+[*] [10:02:14] Inspecting socket descriptors (/proc/net/tcp, /proc/<pid>/fd)...
+  [!] [CRITICAL] [Score: 100] [MITRE: T1059.004] REVERSE SHELL DETECTED
+      Process: PID 14209 (/bin/bash -i) -> Socket 192.168.1.105:41822 -> 45.33.32.156:4444
+      Detail:  File descriptors stdin(0) and stdout(1) bound directly to active network socket.
+      Action:  [AUTONOMIC MITIGATION] -> Cgroups v2 stasis freeze applied. Process suspended.
+      Action:  [NETWORK SEVER]        -> Kernel TCP RST transmitted via ss -K. Connection dropped.
+
+[*] [10:02:15] Auditing process memory mappings (/proc/<pid>/maps)...
+  [!] [HIGH]     [Score: 85]  [MITRE: T1055.009] ANONYMOUS MEMORY INJECTION
+      Target:  PID 8912 (/usr/bin/python3) -> Segment 0x7f9a1b000-0x7f9a20000 (rwxp)
+      Detail:  Anonymous executable memory without disk inode backing (memfd_create detected).
+      Action:  [CONTAINMENT]          -> Memory region flagged, process quarantined under sandbox rule.
+
+[*] [10:02:16] Computing Shannon Entropy over domain queries & process arguments...
+  [!] [HIGH]     [Score: 75]  [MITRE: T1071.004] DNS EXFILTRATION TUNNEL DETECTED
+      Target:  PID 7426 (llama-server) -> Payload Length: 110 characters
+      Entropy: Shannon H(X) = 4.41 bits/byte (Threshold: 3.80). Base64 encoded label detected.
+      Action:  [NETWORK MONITOR]      -> Added to live anomaly tracking list.
+
+[*] [10:02:17] Auditing persistence vectors (systemd units, crontab, shell profiles)...
+      Target:  /etc/cron*, ~/.bashrc, /etc/profile, /etc/ld.so.preload
+      Status:  Zero rogue cron jobs or dynamic linker tampering identified.
+
+✓ Scan finished in 2.84 seconds. System State: THREATS CONTAINED & MITIGATED.
+================================================================================
+SENTRIX TELEMETRY SUMMARY:
+================================================================================
+Processes & Threads Audited: 512
+Socket Endpoints Tracked:    128
+Threats Contained:           2 (1 Cgroup Freeze, 1 TCP RST Sever)
+Threats Flagged:             1 (High-Entropy DNS Tunnel)
+System Health State:         PROTECTED & SECURED
+Web Command Center:          http://localhost:9090 (Active)
+================================================================================
