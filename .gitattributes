@@ -1,0 +1,2 @@
+*.tape linguist-detectable=false
+*.log linguist-detectable=false

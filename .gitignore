@@ -1,4 +1,4 @@
-# Exclude all Rust source code and build files
+# Exclude all source code, build artifacts, and agent metadata
 *.rs
 Cargo.lock
 Cargo.toml
@@ -9,11 +9,15 @@ systemd/
 sentrix
 sentrix-agent
 sentrix-common
+AGENTS.md
+CLAUDE.md
+GEMINI.md
 
-# Keep only documentation and PoC deliverables
+# Keep documentation & PoC deliverables only
 !README.md
 !LICENSE
 !.gitignore
+!.gitattributes
 !docs/
 !docs/*
 !poc/
