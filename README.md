@@ -1,4 +1,4 @@
-# 🛡️ SENTRIX — Autonomous Linux Host Defense & EDR Sentinel
+# 🛡️ Odin — Autonomous Linux Host Defense & EDR Sentinel
 
 [![Rust](https://img.shields.io/badge/Language-Rust-orange?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20x86__64-blue?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/)
@@ -6,9 +6,9 @@
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 > [!NOTE]
-> **Repository Scope:** This repository hosts the **architecture, detection design, telemetry demos, and PoC logs** for **SENTRIX** (and its successor behavioral EDR architecture). Source code is maintained privately.
+> **Repository Scope:** This repository hosts the **architecture, detection design, telemetry demos, and PoC logs** for **Odin** (and its successor behavioral EDR architecture). Source code is maintained privately.
 
-**SENTRIX** is a Linux host defense and Endpoint Detection & Response (EDR) sentinel engineered in **Rust**. It inspects `/proc` process trees, socket file descriptors, anonymous memory mappings, and Linux persistence surfaces with **confidence-tiered scoring (LOW → MEDIUM → HIGH → CONFIRMED)** to detect reverse shells, memory injection, and anomalous network beacons in real time.
+**Odin** is a Linux host defense and Endpoint Detection & Response (EDR) sentinel engineered in **Rust**. It inspects `/proc` process trees, socket file descriptors, anonymous memory mappings, and Linux persistence surfaces with **confidence-tiered scoring (LOW → MEDIUM → HIGH → CONFIRMED)** to detect reverse shells, memory injection, and anomalous network beacons in real time.
 
 ---
 
@@ -38,7 +38,7 @@ flowchart TD
 
 ## 🎥 Proof of Concept & Telemetry
 
-![Sentrix Live Threat Sweep Demo](docs/demo.gif)
+![Odin Live Threat Sweep Demo](docs/demo.gif)
 
 - **Sample Threat Sweep Log:** [`poc/sample_execution.log`](poc/sample_execution.log)
 - **Full Terminal Recording:** [`docs/demo.mp4`](docs/demo.mp4)
