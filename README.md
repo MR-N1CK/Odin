@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/cover.svg" alt="Odin Linux host defense research cover" width="100%"></p>
+
+**Visual guide:** The cover is an editorial project graphic. The architecture and sample log below describe the available evidence. A new real demo will be added when fresh footage is available.
+
 # 🛡️ Odin — Autonomous Linux Host Defense & EDR Sentinel
 
 [![Rust](https://img.shields.io/badge/Language-Rust-orange?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
@@ -36,12 +40,9 @@ flowchart TD
 
 ---
 
-## 🎥 Proof of Concept & Telemetry
+## Detection Evidence
 
-![Odin Live Threat Sweep Demo](docs/demo.gif)
-
-- **Sample Threat Sweep Log:** [`poc/sample_execution.log`](poc/sample_execution.log)
-- **Full Terminal Recording:** [`docs/demo.mp4`](docs/demo.mp4)
+The [sample threat sweep log](poc/sample_execution.log) is available as text. The new video will follow one complete detection from observed process and socket evidence to a clearly explained finding.
 
 ---
 
